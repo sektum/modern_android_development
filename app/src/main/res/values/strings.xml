@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Modern Android development</string>
+    <string name="home_greeting">Modern Android development is running.</string>
+</resources>
